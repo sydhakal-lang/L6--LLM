@@ -137,4 +137,4 @@ if __name__ == "__main__":
               f"\n📄 AI Summary for {user_name}:\n")
         print(Fore.GREEN + summary)
     else:
-        print(Fore.RED + "❌ Failed to generate summary.")
+        print(Fore.RED + "❌ Failed to summarize.")
